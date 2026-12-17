@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+logs/
+**/logs/
+.venv/
+**/.venv/
+target/
+**/target/
+dbt_packages/
+**/dbt_packages/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+config/airflow.cfg
+**/config/airflow.cfg
+.DS_Store

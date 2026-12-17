@@ -1,0 +1,29 @@
+name: walmart_project
+
+profile: walmart_project
+
+seed-paths: ["seeds"]
+model-paths: ["models"]
+macro-paths: ["macros"]
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+seeds:
+  # Builds seeds into '<your_schema_name>_raw'
+  walmart_project:
+    +schema: raw
+
+models:
+  walmart_project:
+    silver_t:
+      +materialized: table
+      +schema: silver_t
+    silver_b:
+      +materialized: table
+      +schema: silver_b
+    gold:
+      +materialized: table
+      +schema: gold
+      ephemeral:
+        +materialized: ephemeral
